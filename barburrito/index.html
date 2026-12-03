@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Seven tickets, done · BarBurrito × Durva</title>
+<meta name="description" content="Seven requests a Digital Marketing Coordinator at BarBurrito would get in a normal week, each with the thinking, the finished work and the best thing to read on it.">
+<meta property="og:title" content="Seven tickets, done · BarBurrito × Durva">
+<meta property="og:description" content="Local store ads, a two-country holiday offer check, 14 US openings, the app rewards push, an agency audit, a weekly report and a franchise request form.">
+<meta property="og:image" content="https://durvathakkar.com/barburrito/share.jpg?v=1">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#4b0a0a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#c23c34; --red2:#b90e31; --maroon:#4b0a0a; --cream:#f4f1e2; --cream2:#ebe6d0; --yolk:#f7c237; --ink:#1c1210; --soft:#5d524b; --muted:#8c8178; --line:#ddd5bd; --white:#fff; --green:#2f8f4e; --amber:#c98a00;
+  --disp:"Archivo Black","Archivo",system-ui,sans-serif; --sans:"Archivo",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+  --pad:clamp(16px,4vw,52px); --max:1220px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+::selection{background:var(--yolk)}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.mono{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase}
+.chip{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;padding:4px 8px;border-radius:4px;background:var(--cream2);color:var(--maroon);white-space:nowrap}
+.chip.r{background:var(--red);color:#fff}.chip.y{background:var(--yolk);color:var(--ink)}.chip.g{background:#dcefe1;color:#1e6a37}.chip.a{background:#fbe9c2;color:#7a5300}.chip.x{background:#f8d8d4;color:#8c1d16}
+
+/* top */
+.top{position:sticky;top:0;z-index:40;background:var(--maroon);color:var(--cream)}
+.top .in{display:flex;align-items:center;justify-content:space-between;gap:14px;height:54px;max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.top img{height:20px}
+.top .who{display:flex;align-items:center;gap:12px}
+.top .who span{color:#d9b9a8}
+.top .done{display:flex;align-items:center;gap:10px;color:var(--yolk)}
+.top .done i{display:block;width:120px;height:6px;border-radius:3px;background:#6d2020;overflow:hidden}
+.top .done i b{display:block;height:100%;width:0;background:var(--yolk);transition:width .3s}
+@media(max-width:640px){.top .who span,.top .done i{display:none}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--cream);border-bottom:2px solid var(--ink)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,60px);align-items:center;max-width:var(--max);margin:0 auto;padding:clamp(40px,6vw,80px) var(--pad)}
+.hero h1{font-family:var(--disp);font-weight:400;font-size:clamp(40px,5.6vw,78px);line-height:.95;letter-spacing:-.02em;text-transform:uppercase;margin-top:16px}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero p{margin-top:20px;font-size:clamp(17px,1.4vw,19px);color:var(--soft);max-width:540px}
+.hero .src{margin-top:18px;font-size:13.5px;color:var(--muted)}
+.hero .src a{color:var(--maroon)}
+@media(max-width:900px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+.hero .chip{white-space:normal}
+
+/* kanban board */
+.board{background:var(--maroon);border-radius:18px;padding:16px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;box-shadow:0 30px 60px -35px rgba(75,10,10,.7)}
+.col{background:rgba(255,255,255,.06);border-radius:12px;padding:10px;min-height:330px;display:flex;flex-direction:column;gap:8px}
+.col h6{font-family:var(--mono);font-weight:500;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#e3c2b1;display:flex;justify-content:space-between}
+.col h6 b{color:var(--yolk);font-weight:500}
+.tk{background:var(--cream);border-radius:8px;padding:8px 9px;font-size:12px;line-height:1.3;box-shadow:0 6px 12px -8px rgba(0,0,0,.5);transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .3s;cursor:pointer;text-decoration:none;display:block}
+.tk:hover{transform:translateY(-2px)}
+.tk small{display:block;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--red);margin-bottom:3px}
+.col.done .tk{background:#fff8de}
+.col.done .tk::after{content:"✓ done";display:block;margin-top:5px;font-family:var(--mono);font-size:9px;letter-spacing:.1em;color:var(--green)}
+@media(max-width:620px){.board{grid-template-columns:1fr 1fr}.col{min-height:0}}
+
+/* ticket sections */
+.ticket{padding:clamp(56px,8vw,100px) 0 0}
+.th{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;align-items:start;margin-bottom:28px}
+.th .num{font-family:var(--disp);font-size:56px;line-height:.9;color:var(--red)}
+.th .num small{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--muted);margin-top:8px}
+.req{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:18px 20px;box-shadow:5px 5px 0 var(--ink)}
+.req .from{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.req h2{font-family:var(--disp);font-weight:400;font-size:clamp(24px,2.8vw,36px);line-height:1.05;letter-spacing:-.01em;margin-top:10px;text-transform:uppercase}
+.req p{color:var(--soft);margin-top:8px;font-size:15.5px}
+.req .jd{margin-top:12px;font-size:13px;color:var(--maroon);background:var(--cream);border-radius:6px;padding:8px 10px}
+@media(max-width:760px){.th{grid-template-columns:1fr;gap:12px}}
+
+.think{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}
+.think div{background:var(--cream2);border-radius:12px;padding:16px 16px 18px;font-size:15px}
+.think b{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:6px;font-weight:600}
+@media(max-width:860px){.think{grid-template-columns:1fr}}
+.lbl{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--maroon);margin:26px 0 12px}
+.lbl::after{content:"";flex:1;height:1.5px;background:var(--ink);opacity:.2}
+.card{background:#fff;border-radius:14px;padding:clamp(16px,2.4vw,24px);box-shadow:0 1px 0 rgba(0,0,0,.04),0 20px 40px -30px rgba(75,10,10,.45)}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.grid2,.grid3{grid-template-columns:minmax(0,1fr)}}
+.read{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.read a{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;text-decoration:none;background:#fff;border:1.5px solid var(--ink);border-radius:999px;padding:7px 13px;transition:background .2s}
+.read a:hover{background:var(--yolk)}
+.read a::before{content:"READ";font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--red)}
+.note{font-size:13px;color:var(--muted);margin-top:10px}
+
+/* tables */
+.tw{overflow-x:auto;border-radius:12px;background:#fff}
+table.t{width:100%;border-collapse:collapse;font-size:14px;min-width:640px}
+table.t th{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:500;text-align:left;padding:10px 12px;background:var(--cream2);white-space:nowrap}
+table.t td{padding:10px 12px;border-top:1px solid #eee6cf;vertical-align:top}
+table.t td.k{font-weight:700;white-space:nowrap}
+table.t code{font-family:var(--mono);font-size:12px;background:var(--cream);padding:1px 5px;border-radius:3px;word-break:break-all}
+
+/* checklist */
+.chk{list-style:none;display:grid;gap:6px}
+.chk li{display:flex;gap:10px;align-items:flex-start;padding:9px 10px;border-radius:8px;background:var(--cream);font-size:14.5px;cursor:pointer;user-select:none;transition:background .2s}
+.chk li i{flex:none;width:20px;height:20px;border-radius:5px;border:2px solid var(--ink);display:grid;place-items:center;font-style:normal;font-size:13px;margin-top:1px;background:#fff}
+.chk li.on{background:#e3f2e6}
+.chk li.on i{background:var(--green);border-color:var(--green);color:#fff}
+.chk li.on i::before{content:"✓"}
+.chk li small{display:block;color:var(--muted);font-size:12.5px}
+.prog{display:flex;align-items:center;gap:10px;margin-bottom:10px;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.prog i{flex:1;height:8px;border-radius:4px;background:var(--cream2);overflow:hidden}
+.prog i b{display:block;height:100%;width:0;background:var(--green);transition:width .3s}
+.launch{margin-top:12px;width:100%;padding:12px;border-radius:10px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;background:var(--cream2);color:var(--muted);transition:all .2s}
+.launch.ready{background:var(--red);color:#fff}
+
+/* ad mocks */
+.fb{background:#fff;border-radius:12px;overflow:hidden;border:1px solid #e4dfcf;max-width:420px;font-family:-apple-system,system-ui,sans-serif}
+.fb .h{display:flex;gap:9px;align-items:center;padding:10px 12px}
+.fb .av{width:36px;height:36px;border-radius:50%;background:var(--red);display:grid;place-items:center}
+.fb .av img{width:30px}
+.fb .h b{font-size:13.5px;display:block;line-height:1.2}
+.fb .h span{font-size:11.5px;color:#65676b}
+.fb .tx{padding:0 12px 10px;font-size:14px;line-height:1.45}
+.fb .im{aspect-ratio:1/1;position:relative;overflow:hidden;background:var(--yolk);container-type:inline-size}
+.fb .im img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fb .bar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;background:#f0f2f5}
+.fb .bar small{display:block;font-size:11px;color:#65676b;text-transform:uppercase}
+.fb .bar b{font-size:14px;display:block;line-height:1.25}
+.fb .bar span.cta{flex:none;background:#e4e6eb;border-radius:6px;padding:7px 12px;font-size:13.5px;font-weight:600}
+.ov{position:absolute;left:6cqw;right:6cqw;z-index:2}
+.ov.t{top:6cqw}.ov.b{bottom:6cqw}
+.burst{display:inline-block;font-family:var(--disp);text-transform:uppercase;line-height:.92;letter-spacing:-.01em}
+.serp{background:#fff;border-radius:12px;padding:16px 18px;border:1px solid #e4dfcf;font-family:arial,sans-serif;max-width:600px}
+.serp .sp{font-size:12px;color:#202124;font-weight:700}
+.serp .u{font-size:12.5px;color:#4d5156;margin-top:2px}
+.serp .hl{font-size:19px;color:#1a0dab;line-height:1.3;margin-top:4px}
+.serp .ds{font-size:14px;color:#4d5156;margin-top:4px;line-height:1.5}
+.serp .sl{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px;font-size:13.5px;color:#1a0dab}
+.cc{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.cc.over{color:var(--red2);font-weight:600}
+.rsa{display:grid;gap:6px}
+.rsa label{display:flex;gap:8px;align-items:center}
+.rsa input{flex:1;border:1.5px solid var(--line);border-radius:8px;padding:8px 10px;font-size:14px;background:var(--cream)}
+
+/* NRO tracker */
+table.nro td.c{text-align:center;cursor:pointer;font-size:16px;user-select:none}
+table.nro td.c[data-s="0"]::before{content:"○";color:#c9bfa5}
+table.nro td.c[data-s="1"]::before{content:"◐";color:var(--amber)}
+table.nro td.c[data-s="2"]::before{content:"●";color:var(--green)}
+table.nro td.flag{color:var(--red2);font-size:12.5px}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;color:var(--soft);margin-top:10px}
+.tline{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;margin-top:6px}
+.tline div{padding:12px 10px 0;border-top:4px solid var(--red);font-size:13.5px}
+.tline div:nth-child(odd){border-color:var(--maroon)}
+.tline div b{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--red)}
+@media(max-width:860px){.tline{grid-template-columns:1fr 1fr;gap:12px}}
+.found{border-left:4px solid var(--red2);background:#fff;border-radius:0 12px 12px 0;padding:14px 16px}
+.found ol{padding-left:18px;display:grid;gap:8px;font-size:14.5px;margin-top:8px}
+.found ol span{color:var(--muted);display:block;font-size:13px}
+
+/* loyalty math */
+.math{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.math div{background:var(--maroon);color:var(--cream);border-radius:12px;padding:14px}
+.math b{display:block;font-family:var(--disp);font-size:30px;color:var(--yolk);line-height:1;font-weight:400}
+.math span{display:block;font-size:13px;margin-top:6px;color:#ead2c4}
+@media(max-width:760px){.math{grid-template-columns:1fr 1fr}}
+.calc{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px;font-size:15px}
+.calc input[type=range]{flex:1;min-width:160px;accent-color:var(--red)}
+.calc output{font-family:var(--disp);font-size:22px;color:var(--red)}
+
+/* agency */
+.notes{font-size:14.5px}
+.notes h5{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin:14px 0 6px}
+.notes h5:first-child{margin-top:0}
+.notes ul{padding-left:18px;display:grid;gap:4px}
+.audit{list-style:none;display:grid;gap:6px}
+.audit li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 10px;background:var(--cream);border-radius:8px;font-size:14px}
+.audit li small{display:block;color:var(--muted);font-size:12.5px}
+.audit li .sw{display:flex;gap:4px}
+.audit li .sw button{font-family:var(--mono);font-size:10px;letter-spacing:.08em;padding:5px 7px;border-radius:5px;background:#fff;border:1px solid var(--line)}
+.audit li .sw button.on[data-v=ok]{background:var(--green);color:#fff;border-color:var(--green)}
+.audit li .sw button.on[data-v=flag]{background:var(--red2);color:#fff;border-color:var(--red2)}
+.score{display:flex;gap:14px;margin-top:10px;font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase}
+.score b{font-family:var(--disp);font-size:20px;font-weight:400}
+
+/* report */
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.kpis div{background:var(--cream);border-radius:10px;padding:12px}
+.kpis span{display:block;font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.kpis b{display:block;font-family:var(--disp);font-size:24px;font-weight:400;margin-top:4px}
+.kpis i{font-style:normal;font-size:12px;color:var(--green)}
+.kpis i.dn{color:var(--red2)}
+@media(max-width:900px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pace{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.pace label{display:grid;gap:4px;font-size:12.5px;color:var(--soft)}
+.pace input{border:1.5px solid var(--line);border-radius:8px;padding:9px 10px;font-size:15px;background:var(--cream)}
+.paceout{margin-top:12px;border-radius:10px;padding:14px;font-size:15px;background:var(--cream)}
+.paceout b{font-family:var(--disp);font-weight:400;font-size:20px}
+.bars{display:grid;gap:8px;margin-top:12px}
+.bars div{display:grid;grid-template-columns:120px minmax(0,1fr) 70px;gap:10px;align-items:center;font-size:13px}
+.bars div i{height:14px;border-radius:7px;background:var(--cream2);overflow:hidden;position:relative}
+.bars div i b{position:absolute;left:0;top:0;bottom:0;background:var(--red);border-radius:7px}
+.bars div i u{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink)}
+@media(max-width:600px){.pace{grid-template-columns:1fr}}
+
+/* request form */
+.form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.form label{display:grid;gap:4px;font-size:12.5px;font-weight:600;color:var(--soft)}
+.form label.f{grid-column:1/-1}
+.form input,.form select,.form textarea{border:1.5px solid var(--line);border-radius:8px;padding:9px 10px;font-size:14.5px;background:var(--cream);font-weight:400;color:var(--ink)}
+.form textarea{min-height:70px}
+.form button{grid-column:1/-1;background:var(--red);color:#fff;border-radius:10px;padding:12px;font-weight:800;letter-spacing:.03em;text-transform:uppercase}
+@media(max-width:600px){.form{grid-template-columns:1fr}}
+.tout{background:var(--maroon);color:var(--cream);border-radius:12px;padding:16px;font-size:14px;min-height:100%}
+.tout .tt{font-family:var(--disp);font-size:20px;color:var(--yolk);line-height:1.1}
+.tout dl{display:grid;grid-template-columns:110px minmax(0,1fr);gap:6px 10px;margin-top:12px}
+.tout dt{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#d9b9a8;padding-top:3px}
+.tout .warn{margin-top:12px;background:rgba(247,194,55,.15);border:1px solid rgba(247,194,55,.5);border-radius:8px;padding:8px 10px;font-size:13px;color:var(--yolk)}
+
+/* end */
+.end{margin-top:clamp(70px,9vw,110px);background:var(--red);color:#fff;padding:clamp(44px,6vw,70px) 0}
+.end .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:end}
+.end h3{font-family:var(--disp);font-weight:400;font-size:clamp(28px,3.6vw,46px);line-height:1;text-transform:uppercase;max-width:680px}
+.end p{margin-top:12px;max-width:620px;color:#fde4dc}
+.end a.b{display:inline-block;background:var(--yolk);color:var(--ink);font-weight:800;padding:13px 20px;border-radius:999px;text-decoration:none}
+.foot{background:var(--maroon);color:#d9b9a8;font-size:12.5px;padding:18px 0}
+.foot .in{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .6s cubic-bezier(.2,.8,.2,1),transform .6s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <div class="who"><img src="img/logo-cream.png" alt="barBURRITO" width="95" height="20"><span class="mono">× Durva Thakkar</span></div>
+  <div class="done mono"><span id="doneTxt">0 / 7 tickets</span><i><b id="doneBar"></b></i></div>
+</div></header>
+
+<section class="hero">
+  <div class="in">
+    <div>
+      <span class="chip r">Digital Marketing Coordinator · Marketing &amp; Technology</span>
+      <h1>Seven tickets this job would get. <em>I did them.</em></h1>
+      <p>Each one has the request, how I'd think about it, the finished work, and the best thing I read on the topic. Everything is built from what BarBurrito and Barrio Burrito Bar publish today.</p>
+      <p class="src">Sources: <a href="https://www.barburrito.ca" target="_blank" rel="noopener">barburrito.ca</a> and <a href="https://www.barrioburritobar.com/store-locations" target="_blank" rel="noopener">barrioburritobar.com</a>, checked December 3, 2026. Budgets and results marked "example" are there to show the format.</p>
+    </div>
+    <div class="board" id="board" aria-label="Ticket board">
+      <div class="col" data-c="0"><h6>Requested <b id="c0">7</b></h6></div>
+      <div class="col" data-c="1"><h6>Doing <b id="c1">0</b></h6></div>
+      <div class="col" data-c="2"><h6>QA <b id="c2">0</b></h6></div>
+      <div class="col done" data-c="3"><h6>Done <b id="c3">0</b></h6></div>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+
+<!-- ========== T1 LOCAL STORE MARKETING ========== -->
+<section class="ticket" id="t1">
+  <div class="th rv">
+    <div class="num">01<small>Local store marketing</small></div>
+    <div class="req">
+      <div class="from"><span>From: franchise partner</span><span>Store: Calgary, Seton Superstore</span><span>Due: Mon</span></div>
+      <h2>"Can we push catering to offices near the store in December?"</h2>
+      <p>Holiday lunches are the moment. The store wants orders, not likes.</p>
+      <div class="jd">JD: Execute location-specific advertising campaigns in support of local store marketing initiatives and franchise partner requests.</div>
+    </div>
+  </div>
+  <div class="think rv">
+    <div><b>Who decides</b>An office manager or team lead, at a desk, a few days before the lunch. Weekday mornings, not Saturday night.</div>
+    <div><b>Where they are</b>Close to the store. Target people who are actually in the area (Google's "Presence"), not people who are just interested in Calgary.</div>
+    <div><b>Two jobs, two platforms</b>Meta puts the idea in front of them. Google Search catches "catering near me" when they're ready. Both land on the catering order page with tracking.</div>
+  </div>
+  <div class="lbl">The setup sheet</div>
+  <div class="tw rv"><table class="t">
+    <tr><th>Item</th><th>Meta</th><th>Google Search</th></tr>
+    <tr><td class="k">Objective</td><td>Traffic to the catering page</td><td>Conversions: catering order started</td></tr>
+    <tr><td class="k">Location</td><td>Store address, 5 km radius</td><td>Same radius, location option "Presence" only</td></tr>
+    <tr><td class="k">Schedule</td><td>Dec 1 to Dec 19, Mon to Fri, 7 am to 2 pm</td><td>Dec 1 to Dec 19, all days, bids up weekday mornings</td></tr>
+    <tr><td class="k">Budget (example)</td><td>$15/day</td><td>$20/day, capped by search volume</td></tr>
+    <tr><td class="k">Keywords</td><td>n/a</td><td>catering calgary, office lunch catering, burrito catering, team lunch seton</td></tr>
+    <tr><td class="k">Creative</td><td>Catering spread photo, square + vertical</td><td>Responsive search ad, sitelinks below</td></tr>
+    <tr><td class="k">Destination</td><td colspan="2"><code>barburrito.ca/catering/?utm_source=meta&amp;utm_medium=paid-social&amp;utm_campaign=lsm-calgary-seton-catering-dec</code> (Google: <code>utm_source=google&amp;utm_medium=cpc</code>)</td></tr>
+    <tr><td class="k">Phone</td><td colspan="2">1-844-99-SALSA, as on the catering page</td></tr>
+  </table></div>
+  <div class="lbl">The ads</div>
+  <div class="grid2">
+    <div class="rv">
+      <div class="fb">
+        <div class="h"><div class="av"><img src="img/logo-cream.png" alt=""></div><div><b>barBURRITO Calgary Seton</b><span>Sponsored · 🌐</span></div></div>
+        <div class="tx">Team lunch, sorted. Burritos by the box or a build-your-own bar for the whole office. Order catering online from our Seton store.</div>
+        <div class="im"><img class="bg" src="img/bbox.jpg" alt="A BarBurrito BBox meal"><div class="ov t"><span class="burst" style="font-size:9cqw;color:var(--red)">Holiday lunch?<br>We'll bring it.</span></div></div>
+        <div class="bar"><div><small>barburrito.ca</small><b>Office catering near Seton</b></div><span class="cta">Order now</span></div>
+      </div>
+    </div>
+    <div class="rv">
+      <div class="serp">
+        <div class="sp">Sponsored</div>
+        <div class="u">barburrito.ca/catering</div>
+        <div class="hl" id="serpH">Office Catering in Seton | Burritos by the Box | Order Online Today</div>
+        <div class="ds" id="serpD">Burritos, bowls or a build-your-own bar for the whole team. Order catering online.</div>
+        <div class="sl"><span>Catering menu</span><span>Burritos by the box</span><span>Bowl platter</span><span>Call 1-844-99-SALSA</span></div>
+      </div>
+      <div class="card" style="margin-top:12px">
+        <span class="mono" style="color:var(--muted)">Headlines (30 max) and description (90 max), counted live</span>
+        <div class="rsa" style="margin-top:10px">
+          <label><input data-max="30" data-to="h1" value="Office Catering in Seton"><span class="cc"></span></label>
+          <label><input data-max="30" data-to="h2" value="Burritos by the Box"><span class="cc"></span></label>
+          <label><input data-max="30" data-to="h3" value="Order Online Today"><span class="cc"></span></label>
+          <label><input data-max="90" data-to="d1" value="Burritos, bowls or a build-your-own bar for the whole team. Order catering online."><span class="cc"></span></label>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="lbl">Before it goes live</div>
+  <div class="card rv" data-qa="t1">
+    <div class="prog"><span>Launch check</span><i><b></b></i><span class="pc">0/8</span></div>
+    <ul class="chk">
+      <li><i></i><div>Radius is centred on 105 - 19651 Seton Way SE, not "Calgary"<small>A city target would spend money in the NW for a SE store.</small></div></li>
+      <li><i></i><div>Google location option set to Presence</div></li>
+      <li><i></i><div>Ad schedule matches the store's catering hours</div></li>
+      <li><i></i><div>Catering page loads on mobile and the store is selectable</div></li>
+      <li><i></i><div>UTM link opens the right page and shows in GA4 real-time</div></li>
+      <li><i></i><div>Phone extension shows 1-844-99-SALSA</div></li>
+      <li><i></i><div>Franchise partner approved budget and dates in writing</div></li>
+      <li><i></i><div>Campaign added to the active campaigns tracker</div></li>
+    </ul>
+    <button class="launch" type="button">Check all 8 to launch</button>
+  </div>
+  <div class="read rv"><a href="https://support.google.com/google-ads/answer/1722038" target="_blank" rel="noopener">Google Ads: advanced location options</a><a href="https://uberall.com/en-us/resources/blog/social-media-ads-best-practices" target="_blank" rel="noopener">Uberall: local social ads for multi-location brands</a><a href="https://www.straightnorth.com/blog/local-business-advertising-on-meta-tips-for-driving-in-store-results/" target="_blank" rel="noopener">Straight North: Meta ads for in-store results</a></div>
+</section>
+
+<!-- ========== T2 NATIONAL PROMO QA ========== -->
+<section class="ticket" id="t2">
+  <div class="th rv">
+    <div class="num">02<small>National promotion</small></div>
+    <div class="req">
+      <div class="from"><span>From: CTO</span><span>Brands: BarBurrito + Barrio Burrito Bar</span><span>Due: today</span></div>
+      <h2>"Both gift card offers go live this week. Check everything before they spend."</h2>
+      <p>Two brands, two countries, two different offers. One wrong link and a Canadian sees a US deal.</p>
+      <div class="jd">JD: Ensure campaign budgets, geographic targeting, creative assets, promotional messaging and destination links are accurate.</div>
+    </div>
+  </div>
+  <div class="think rv">
+    <div><b>Biggest risk</b>The wrong offer in the wrong country. Every ad set needs a country target and an exclusion for the other one.</div>
+    <div><b>Second risk</b>The asterisk. The US offer has one, so its terms must be on the page the ad sends people to.</div>
+    <div><b>What I don't know yet</b>End dates and the exact Canadian bonus. I write those down as questions, not guesses.</div>
+  </div>
+  <div class="lbl">The offer check</div>
+  <div class="tw rv"><table class="t">
+    <tr><th>Check</th><th>BarBurrito (Canada)</th><th>Barrio Burrito Bar (US)</th></tr>
+    <tr><td class="k">Offer as published</td><td>"Give the Gift of Cravings. Get a Little Something Back."</td><td>"Give a Gift &amp; Get a Gift: $5 Bonus Card with purchase of a $25 Gift Card*"</td></tr>
+    <tr><td class="k">Currency</td><td>CAD</td><td>USD, and the $ must not run in Canadian ads</td></tr>
+    <tr><td class="k">Geo target</td><td>Canada, exclude United States</td><td>United States, exclude Canada</td></tr>
+    <tr><td class="k">Landing page</td><td>barburrito.ca/gift-cards/</td><td>barrioburritobar.com gift card page</td></tr>
+    <tr><td class="k">Terms visible on landing page</td><td><span class="chip a">Confirm</span></td><td><span class="chip a">Confirm the * terms</span></td></tr>
+    <tr><td class="k">Bonus amount in ad copy</td><td><span class="chip a">Ask: what is the "little something"?</span></td><td><span class="chip g">$5 on $25</span></td></tr>
+    <tr><td class="k">End date</td><td><span class="chip a">Ask</span></td><td><span class="chip a">Ask</span></td></tr>
+    <tr><td class="k">French version</td><td>Needed for Quebec ads, site has /fr/</td><td>n/a</td></tr>
+  </table></div>
+  <div class="lbl">Copy for each, so the offers never mix</div>
+  <div class="grid2">
+    <div class="card rv"><span class="chip r">Canada</span>
+      <ol style="padding-left:18px;margin-top:10px;display:grid;gap:8px;font-size:15px">
+        <li>Give the gift of cravings this year. Gift cards in any amount, plus a little something back for you.</li>
+        <li>The easiest gift on the list: a BarBurrito gift card. Buy one and get a little something back.</li>
+        <li>FR: Offrez des envies. Cartes-cadeaux BarBurrito, avec une petite surprise pour vous.<small style="display:block;color:var(--muted);font-size:12.5px">For the Quebec team to review before it runs.</small></li>
+      </ol>
+    </div>
+    <div class="card rv"><span class="chip r">United States</span>
+      <ol style="padding-left:18px;margin-top:10px;display:grid;gap:8px;font-size:15px">
+        <li>Give a $25 Barrio gift card, get a $5 bonus card for yourself.*</li>
+        <li>Holiday shopping, done in one stop: buy a $25 gift card and we'll add $5 for you.*</li>
+        <li>Gift the good stuff. $5 bonus card with every $25 gift card.*<small style="display:block;color:var(--muted);font-size:12.5px">*Terms linked on the landing page.</small></li>
+      </ol>
+    </div>
+  </div>
+  <div class="read rv"><a href="https://support.google.com/google-ads/answer/1722043" target="_blank" rel="noopener">Google Ads: target ads to geographic locations</a><a href="https://www.trackingplan.com/blog/ppc-audit-checklist" target="_blank" rel="noopener">Trackingplan: 10-point PPC audit checklist</a></div>
+</section>
+
+<!-- ========== T3 NEW RESTAURANT OPENINGS ========== -->
+<section class="ticket" id="t3">
+  <div class="th rv">
+    <div class="num">03<small>New restaurant openings</small></div>
+    <div class="req">
+      <div class="from"><span>From: development team</span><span>14 US stores marked "Coming Soon"</span><span>Ongoing</span></div>
+      <h2>"Keep every opening's digital side on track."</h2>
+      <p>Fourteen stores across eight states, each needing a Google profile, a location page and ads before and after the doors open.</p>
+      <div class="jd">JD: Create, verify and maintain Google Business Profiles. Set up grand opening, now-open and pre-opening campaigns. Maintain opening checklists.</div>
+    </div>
+  </div>
+  <div class="think rv">
+    <div><b>Google profile first</b>Set the opening date before verifying, so the store never shows as open early. Google shows that date 90 days ahead.</div>
+    <div><b>The page has to be complete</b>Ads and Maps both send people to the location page. A missing ZIP or phone hurts both.</div>
+    <div><b>Ads in three beats</b>Pre-opening (build hype), now open (the first two weeks), then app sign-ups to turn first visits into regulars.</div>
+  </div>
+  <div class="lbl">Every opening on one plan</div>
+  <div class="tline rv">
+    <div><b>T−60</b>Google profile created, opening date set, then verified</div>
+    <div><b>T−45</b>Location page complete: ZIP, phone, hours, order link</div>
+    <div><b>T−30</b>Pre-opening ads, 5 km, "Coming soon to…"</div>
+    <div><b>T−7</b>Profile photos and opening hours final</div>
+    <div><b>T+0</b>Now-open burst, Meta + Google, two weeks</div>
+    <div><b>T+30</b>App download push, review of results</div>
+  </div>
+  <div class="lbl">Tracker: the 14 stores listed today (click a dot to move it along)</div>
+  <div class="tw rv"><table class="t nro" id="nro">
+    <tr><th>Store</th><th>City, state</th><th>Google profile</th><th>Opening date set</th><th>Location page</th><th>Pre-opening ads</th><th>Now-open ads</th><th>What's missing on the site</th></tr>
+  </table></div>
+  <div class="legend"><span>○ not started</span><span style="color:var(--amber)">◐ in progress</span><span style="color:var(--green)">● done</span><span>Statuses start empty: only the "missing" column is real data.</span></div>
+  <div class="found rv" style="margin-top:16px">
+    <b>Found while building the tracker</b>
+    <ol>
+      <li>11 of the 14 upcoming stores have no ZIP code on their listing, and 12 have no phone number.<span>Easy to fill as each lease and phone line is confirmed. Google and Maps lean on complete addresses.</span></li>
+      <li>Franklin Square is listed as "New York, New York".<span>Franklin Square is on Long Island, in Nassau County. Ads with a city target would aim at Manhattan.</span></li>
+      <li>The open Shorewood, Illinois store shows 615-738-8485.<span>615 is a Nashville, Tennessee area code. Worth checking it is the right number.</span></li>
+    </ol>
+  </div>
+  <div class="read rv"><a href="https://support.google.com/business/answer/9174409" target="_blank" rel="noopener">Google: set an opening date for a new business</a><a href="https://blog.marqii.com/how-to-set-yourself-up-for-success-before-a-grand-opening/" target="_blank" rel="noopener">Marqii: before a grand opening</a><a href="https://www.touchbistro.com/blog/restaurant-launch-promotion-checklist" target="_blank" rel="noopener">TouchBistro: launch promotion checklist</a></div>
+</section>
+
+<!-- ========== T4 LOYALTY ========== -->
+<section class="ticket" id="t4">
+  <div class="th rv">
+    <div class="num">04<small>Loyalty + app</small></div>
+    <div class="req">
+      <div class="from"><span>From: CRM + Loyalty team</span><span>BarBurrito Canada app</span><span>Q1 push</span></div>
+      <h2>"Move people from delivery apps to our app."</h2>
+      <p>Points don't count on third-party delivery. That is the whole story, if we tell it simply.</p>
+      <div class="jd">JD: Execute campaigns supporting loyalty programs, member offers and app downloads. Verify offer details, eligibility and links before launch.</div>
+    </div>
+  </div>
+  <div class="think rv">
+    <div><b>Lead with the math</b>1 point per $1, and 100 points is $5. That is 5% back on every order placed in the app, and nothing through delivery apps.</div>
+    <div><b>Make the first win fast</b>The birthday churro and app-only offers give a reason to download today, not after 100 points.</div>
+    <div><b>Measure installs and orders</b>Downloads are step one. The real number is second orders in the app within 30 days.</div>
+  </div>
+  <div class="lbl">What the app gives today, from the FAQ</div>
+  <div class="math rv">
+    <div><b>1 pt</b><span>for every $1, in store or in the app</span></div>
+    <div><b>100 = $5</b><span>points to dollars, so 5% back</span></div>
+    <div><b>Free churro</b><span>on your birthday, with your date saved</span></div>
+    <div><b>No expiry</b><span>points don't expire, right now</span></div>
+  </div>
+  <div class="card rv" style="margin-top:12px">
+    <span class="mono" style="color:var(--muted)">For the ad copy: what does a regular leave on the table?</span>
+    <div class="calc"><span><b id="lOv">4</b> orders a month</span><input type="range" min="1" max="12" value="4" id="lOrd" aria-label="Orders a month"><span>at <b id="lAv">$16</b> each</span><input type="range" min="10" max="40" value="16" id="lAmt" aria-label="Order amount"><span>→ points worth</span><output id="lOut">$38</output><span>a year</span></div>
+    <p class="note">5% of what they spend through the app. On delivery apps that's $0.</p>
+  </div>
+  <div class="lbl">Three ads, three angles</div>
+  <div class="grid3">
+    <div class="fb rv"><div class="h"><div class="av"><img src="img/logo-cream.png" alt=""></div><div><b>barBURRITO</b><span>Sponsored</span></div></div><div class="tx">Ordering through a delivery app? You're skipping your points. Order in the BarBurrito app and every $1 counts.</div><div class="im" style="background:var(--yolk)"><img class="bg" src="img/burrito.jpg" alt=""><div class="ov t"><span class="burst" style="font-size:9cqw;color:var(--red)">Same burrito.<br>Plus points.</span></div></div><div class="bar"><div><small>App Store · Google Play</small><b>Earn on every order</b></div><span class="cta">Install now</span></div></div>
+    <div class="fb rv"><div class="h"><div class="av"><img src="img/logo-cream.png" alt=""></div><div><b>barBURRITO</b><span>Sponsored</span></div></div><div class="tx">Your birthday churro is waiting. Download the app, save your birthday, and it's on us.</div><div class="im" style="background:var(--yolk)"><img class="bg" src="img/churros.jpg" alt=""><div class="ov b"><span class="burst" style="font-size:8cqw;color:#fff;background:var(--maroon);padding:1.5cqw 3cqw;border-radius:2cqw">Birthday?<br>Churro's on us.</span></div></div><div class="bar"><div><small>App Store · Google Play</small><b>Free churro on your birthday</b></div><span class="cta">Install now</span></div></div>
+    <div class="fb rv"><div class="h"><div class="av"><img src="img/logo-cream.png" alt=""></div><div><b>barBURRITO</b><span>Sponsored</span></div></div><div class="tx">100 points = $5 off. Points never expire. Scan in store or order ahead in the app.</div><div class="im"><img class="bg" src="img/app.png" alt="" style="object-fit:contain;background:var(--cream)"><div class="ov b" style="text-align:right"><span class="burst" style="font-size:8cqw;color:#fff;background:var(--red);padding:1.4cqw 2.6cqw;border-radius:2cqw">100 pts = $5</span></div></div><div class="bar"><div><small>App Store · Google Play</small><b>Order ahead, earn more</b></div><span class="cta">Install now</span></div></div>
+  </div>
+  <div class="card rv" style="margin-top:14px" data-qa="t4">
+    <div class="prog"><span>Offer check with the CRM team</span><i><b></b></i><span class="pc">0/6</span></div>
+    <ul class="chk">
+      <li><i></i><div>"1 point per $1" and "100 points = $5" still match the FAQ on the day of launch</div></li>
+      <li><i></i><div>Birthday churro: confirm the birthday must be saved before the day</div></li>
+      <li><i></i><div>"Points don't expire" only if that is still policy; the FAQ says "currently"</div></li>
+      <li><i></i><div>App store links open the BarBurrito Canada app, not the US one</div></li>
+      <li><i></i><div>In-store QR code tested on iPhone and Android</div></li>
+      <li><i></i><div>Install and first-order events set up so the report can count them</div></li>
+    </ul>
+  </div>
+  <div class="read rv"><a href="https://www.olo.com/blog/tips-for-increasing-restaurant-app-downloads" target="_blank" rel="noopener">Olo: increasing restaurant app downloads</a><a href="https://loyaltyplant.com/blog/restaurant-app-retention/" target="_blank" rel="noopener">LoyaltyPlant: restaurant app retention</a><a href="https://www.paytronix.com/blog/loyalty-apps-for-restaurants" target="_blank" rel="noopener">Paytronix: loyalty apps for restaurants</a></div>
+</section>
+
+<!-- ========== T5 AGENCY ========== -->
+<section class="ticket" id="t5">
+  <div class="th rv">
+    <div class="num">05<small>Agency coordination</small></div>
+    <div class="req">
+      <div class="from"><span>From: CTO</span><span>Weekly agency call</span><span>Every Tue</span></div>
+      <h2>"Take the notes, chase the actions, and audit what they run."</h2>
+      <p>The agency builds most campaigns. Someone in-house has to make sure what's live matches what was agreed.</p>
+      <div class="jd">JD: Document notes, decisions and deadlines. Follow up on deliverables. Audit structure, targeting, budgets, creative and tracking. Escalate discrepancies.</div>
+    </div>
+  </div>
+  <div class="think rv">
+    <div><b>Notes that get used</b>Decisions and owners first, discussion last. Sent the same day, so nobody remembers it differently.</div>
+    <div><b>Audit tracking first</b>If conversions are counted wrong, every other number in the report is wrong too.</div>
+    <div><b>Compare on one source</b>Google counts 30 days after a click, Meta 7 days after a click or 1 after a view. Judge both against GA4.</div>
+  </div>
+  <div class="grid2">
+    <div class="card notes rv">
+      <span class="chip a">Example notes · format</span>
+      <h5 style="margin-top:12px">Decisions</h5>
+      <ul><li>Holiday gift card ads run in both countries from Dec 4, with a country exclusion on each.</li><li>Calgary Seton catering test approved at $35/day total.</li></ul>
+      <h5>Actions</h5>
+      <table class="t" style="min-width:0"><tr><th>What</th><th>Who</th><th>By</th></tr><tr><td>Send gift card end dates</td><td>Marketing</td><td>Wed</td></tr><tr><td>Add Canada exclusion to US ad sets</td><td>Agency</td><td>Thu</td></tr><tr><td>Share November spend vs invoice</td><td>Agency</td><td>Fri</td></tr></table>
+      <h5>Open questions</h5>
+      <ul><li>Who owns Google profiles for the 14 upcoming US stores?</li></ul>
+    </div>
+    <div class="card rv">
+      <span class="mono" style="color:var(--muted)">Monthly audit of agency-run campaigns</span>
+      <ul class="audit" id="audit" style="margin-top:10px">
+        <li><div>Conversions fire once, on the right page<small>Test an order, check it in Events Manager and Google Ads</small></div><div class="sw"><button data-v="ok">OK</button><button data-v="flag">FLAG</button></div></li>
+        <li><div>Store ads use Presence, not interest<small>Location options on every local campaign</small></div><div class="sw"><button data-v="ok">OK</button><button data-v="flag">FLAG</button></div></li>
+        <li><div>Country exclusions on every promo<small>Canada vs US offers</small></div><div class="sw"><button data-v="ok">OK</button><button data-v="flag">FLAG</button></div></li>
+        <li><div>Spend matches the plan and the invoice<small>Within 5%, by campaign</small></div><div class="sw"><button data-v="ok">OK</button><button data-v="flag">FLAG</button></div></li>
+        <li><div>Live creative is the approved version<small>Price, offer, legal line</small></div><div class="sw"><button data-v="ok">OK</button><button data-v="flag">FLAG</button></div></li>
+        <li><div>Every link works and carries UTMs<small>Click each ad in preview</small></div><div class="sw"><button data-v="ok">OK</button><button data-v="flag">FLAG</button></div></li>
+        <li><div>Naming follows the convention<small>brand-country-type-store-offer-month</small></div><div class="sw"><button data-v="ok">OK</button><button data-v="flag">FLAG</button></div></li>
+        <li><div>Search terms reviewed, negatives added<small>No "barburrito jobs" spend</small></div><div class="sw"><button data-v="ok">OK</button><button data-v="flag">FLAG</button></div></li>
+      </ul>
+      <div class="score"><span>OK <b id="aOk" style="color:var(--green)">0</b></span><span>Flags <b id="aFl" style="color:var(--red2)">0</b></span><span id="aMsg" style="margin-left:auto;color:var(--muted)">Click through the checks</span></div>
+    </div>
+  </div>
+  <div class="read rv"><a href="https://www.swydo.com/blog/ppc-audit" target="_blank" rel="noopener">Swydo: the PPC audit guide</a><a href="https://databox.com/ppc-audit-with-ai" target="_blank" rel="noopener">Databox: comparing platforms on one source</a><a href="https://www.growthmentor.com/blog/audit-your-own-ad-account" target="_blank" rel="noopener">GrowthMentor: audit your own ad account</a></div>
+</section>
+
+<!-- ========== T6 REPORTING ========== -->
+<section class="ticket" id="t6">
+  <div class="th rv">
+    <div class="num">06<small>Reporting + budgets</small></div>
+    <div class="req">
+      <div class="from"><span>From: CTO</span><span>Every Monday</span><span>One screen</span></div>
+      <h2>"How did last week go, and are we on budget?"</h2>
+      <p>Five numbers, one pacing check, three sentences on what changes this week.</p>
+      <div class="jd">JD: Compile performance reports. Maintain budgets and trackers. Monitor spend and identify discrepancies.</div>
+    </div>
+  </div>
+  <div class="card rv">
+    <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:baseline"><b style="font-family:var(--disp);font-weight:400;font-size:20px;text-transform:uppercase">Week of Nov 30 · all paid media</b><span class="chip a">Example numbers · format</span></div>
+    <div class="kpis" style="margin-top:12px">
+      <div><span>Spend</span><b>$4,820</b><i>107% of plan to date</i></div>
+      <div><span>Online orders</span><b>612</b><i>+8% wk/wk</i></div>
+      <div><span>Cost per order</span><b>$7.88</b><i>−$0.40</i></div>
+      <div><span>App installs</span><b>1,140</b><i class="dn">−3%</i></div>
+      <div><span>Catering leads</span><b>36</b><i>+12</i></div>
+    </div>
+    <div class="grid2" style="margin-top:16px">
+      <div>
+        <span class="mono" style="color:var(--muted)">Pacing by campaign, line = where it should be today</span>
+        <div class="bars" id="bars"></div>
+      </div>
+      <div>
+        <span class="mono" style="color:var(--muted)">Pacing check</span>
+        <div class="pace" style="margin-top:8px">
+          <label>Monthly budget ($)<input type="number" id="pB" value="20000"></label>
+          <label>Spent so far ($)<input type="number" id="pS" value="4820"></label>
+          <label>Day of month<input type="number" id="pD" value="7" min="1" max="31"></label>
+        </div>
+        <div class="paceout" id="pOut"></div>
+      </div>
+    </div>
+    <div style="margin-top:16px;display:grid;gap:6px;font-size:15px">
+      <div><b style="color:var(--green)">Worked:</b> Catering search in Calgary Seton brought 36 leads at a lower cost than Meta.</div>
+      <div><b style="color:var(--red2)">Didn't:</b> App installs dipped after the churro ad ran past its third week. Creative fatigue.</div>
+      <div><b>This week:</b> Swap in the "same burrito, plus points" ad and move $300 from Meta to catering search.</div>
+    </div>
+  </div>
+  <div class="read rv"><a href="https://searchengineland.com/agency-grade-ppc-audits-reports-growth-roadmaps-460929" target="_blank" rel="noopener">Search Engine Land: audits, reports and roadmaps</a><a href="https://www.swydo.com/blog/ppc-audit" target="_blank" rel="noopener">Swydo: what goes in a PPC report</a></div>
+</section>
+
+<!-- ========== T7 PROCESS ========== -->
+<section class="ticket" id="t7">
+  <div class="th rv">
+    <div class="num">07<small>Process improvement</small></div>
+    <div class="req">
+      <div class="from"><span>From: me</span><span>For: franchise partners</span><span>Idea</span></div>
+      <h2>"Local ad requests arrive by email, text and phone. Let's use one form."</h2>
+      <p>A short request form that turns into a ready ticket with the budget, dates, radius, link and a list of what's missing.</p>
+      <div class="jd">JD: Identify opportunities to improve existing processes, documentation and workflows.</div>
+    </div>
+  </div>
+  <div class="grid2">
+    <form class="card form rv" id="lsm">
+      <label>Brand<select name="brand"><option>BarBurrito (Canada)</option><option>Barrio Burrito Bar (US)</option></select></label>
+      <label>Store<input name="store" value="Calgary – Seton Superstore"></label>
+      <label>Goal<select name="goal"><option>Catering orders</option><option>More walk-ins</option><option>App sign-ups</option><option>Grand opening</option><option>Local event</option></select></label>
+      <label>Budget per day ($)<input name="budget" type="number" value="35"></label>
+      <label>Start<input name="start" type="date" value="2026-12-07"></label>
+      <label>End<input name="end" type="date" value="2026-12-19"></label>
+      <label class="f">Anything we should know?<textarea name="notes">Office parks east of the store, busy weekday lunch.</textarea></label>
+      <button type="submit">Create the ticket</button>
+    </form>
+    <div class="tout rv" id="tOut"><div class="tt">Fill the form and press create.</div><p style="margin-top:8px;color:#ead2c4">The ticket appears here, with the naming, link and checks filled in for you.</p></div>
+  </div>
+</section>
+
+</main>
+
+<section class="end">
+  <div class="wrap in">
+    <div><h3>That's the week.</h3><p>I'm Durva, a marketer in Barrie, Ontario. I made this to show how I'd work in the role. I'd be glad to walk through any of it.</p></div>
+    <a class="b" href="mailto:durvathakker7@gmail.com?subject=BarBurrito%20%C2%B7%20Digital%20Marketing%20Coordinator">durvathakker7@gmail.com</a>
+  </div>
+</section>
+<div class="foot"><div class="wrap in"><span>Made by Durva Thakkar for a job application. Not affiliated with BarBurrito or Barrio Burrito Bar.</span><span>Facts checked Dec 3, 2026</span></div></div>
+
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+/* board */
+const T=[['01','Calgary Seton: catering ads','t1'],['02','Gift card offers: CA + US check','t2'],['03','14 US openings tracker','t3'],['04','Delivery app → our app','t4'],['05','Agency notes + audit','t5'],['06','Monday report + pacing','t6'],['07','One form for local requests','t7']];
+const cols=$$('#board .col');
+T.forEach(([n,t,id])=>{const a=document.createElement('a');a.className='tk';a.href='#'+id;a.innerHTML='<small>TICKET '+n+'</small>'+t;a.dataset.id=id;cols[0].appendChild(a);});
+const count=()=>cols.forEach((c,i)=>$('#c'+i).textContent=c.querySelectorAll('.tk').length);
+const done=new Set();
+function moveTo(id,ci){const tk=$('.tk[data-id="'+id+'"]');if(tk&&tk.parentElement!==cols[ci]){cols[ci].appendChild(tk);count();}}
+function markDone(id){if(done.has(id))return;done.add(id);moveTo(id,3);$('#doneTxt').textContent=done.size+' / 7 tickets';$('#doneBar').style.width=(done.size/7*100)+'%';}
+const intro=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// little intro: tickets walk across once
+if(!intro){T.forEach(([,,id],i)=>{setTimeout(()=>moveTo(id,1),500+i*220);setTimeout(()=>moveTo(id,2),1700+i*220);setTimeout(()=>moveTo(id,0),3200+i*120);});}
+count();
+// as you read a ticket, it lands in Done
+const tio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&e.intersectionRatio>.25){markDone(e.target.id);}}),{threshold:[.25]});
+setTimeout(()=>$$('section.ticket').forEach(s=>tio.observe(s)),3600);
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.06});
+$$('.rv').forEach(el=>io.observe(el));
+if(/[?&]shot/.test(location.search))$$('.rv').forEach(el=>{el.style.transition='none';el.classList.add('in')});
+
+/* checklists */
+$$('[data-qa]').forEach(box=>{const items=[...box.querySelectorAll('.chk li')],bar=box.querySelector('.prog b'),pc=box.querySelector('.pc'),btn=box.querySelector('.launch');
+  const upd=()=>{const n=items.filter(i=>i.classList.contains('on')).length;bar.style.width=(n/items.length*100)+'%';pc.textContent=n+'/'+items.length;if(btn){btn.classList.toggle('ready',n===items.length);btn.textContent=n===items.length?'Ready to launch ✓':'Check all '+items.length+' to launch';}};
+  items.forEach(i=>i.addEventListener('click',()=>{i.classList.toggle('on');upd();}));upd();});
+
+/* RSA counters */
+const rsa=$$('.rsa input');
+function rs(){rsa.forEach(i=>{const c=i.nextElementSibling,m=+i.dataset.max;c.textContent=i.value.length+'/'+m;c.classList.toggle('over',i.value.length>m);});
+  const v=k=>rsa.find(i=>i.dataset.to===k).value;$('#serpH').textContent=[v('h1'),v('h2'),v('h3')].filter(Boolean).join(' | ');$('#serpD').textContent=v('d1');}
+rsa.forEach(i=>i.addEventListener('input',rs));rs();
+
+/* NRO tracker, real listings Dec 3 2026 */
+const NRO=[['Shoppes at Alafia','Riverview, FL','ZIP, phone'],['Loughman Crossing','Davenport, FL','ZIP, phone'],['Silver Crossing','Ocoee, FL','ZIP'],['Butler Plaza','Gainesville, FL','Phone'],['Grand Oaks Town Center','Ocala, FL','Phone'],['Riverpoint','Chicago, IL','Phone'],['Bel Pre Road','Silver Spring, MD','ZIP, phone'],['12 Mile Rd','Warren, MI','ZIP'],['640 Franklin Ave','Franklin Square, NY','ZIP, phone, wrong city'],['Wilkes-Barre Township Marketplace','Wilkes-Barre, PA','ZIP, phone'],['Main Street Center','Mount Joy, PA','ZIP, phone'],['Bella Place Shopping Center','Smyrna, TN','ZIP, phone'],['North Freeway','Fort Worth, TX','ZIP, phone'],['Central Park Shopping Center','Fredericksburg, VA','ZIP, phone']];
+const tb=$('#nro');
+NRO.forEach(([s,c,m])=>{const tr=document.createElement('tr');tr.innerHTML='<td class="k">'+s+'</td><td>'+c+'</td>'+'<td class="c" data-s="0"></td>'.repeat(5)+'<td class="flag">'+m+'</td>';tb.appendChild(tr);});
+tb.addEventListener('click',e=>{const td=e.target.closest('td.c');if(td)td.dataset.s=(+td.dataset.s+1)%3;});
+
+/* loyalty calc */
+const lc=()=>{const o=+$('#lOrd').value,a=+$('#lAmt').value;$('#lOut').textContent='$'+Math.round(o*a*12*0.05);$('#lOv').textContent=o;$('#lAv').textContent='$'+a;$('#lOrd').title=o+' orders';$('#lAmt').title='$'+a;};
+['#lOrd','#lAmt'].forEach(s=>$(s).addEventListener('input',lc));lc();
+
+/* audit */
+const au=$$('#audit li');
+au.forEach(li=>li.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{li.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));const ok=$$('#audit button.on[data-v=ok]').length,fl=$$('#audit button.on[data-v=flag]').length;$('#aOk').textContent=ok;$('#aFl').textContent=fl;$('#aMsg').textContent=ok+fl<au.length?(au.length-ok-fl)+' left':(fl?fl+' to escalate, in writing, with screenshots':'Clean month. Note it in the tracker.');})));
+
+/* pacing */
+const C=[['Gift cards CA',3800,1150],['Gift cards US',5200,1490],['Catering Seton',1050,390],['App installs',6000,1210],['Openings US',3950,580]];
+function pace(){const b=+$('#pB').value||0,s=+$('#pS').value||0,d=Math.min(31,Math.max(1,+$('#pD').value||1));const exp=b*d/31,r=exp?s/exp:0;
+  const st=r>1.1?['Overspending','var(--red2)']:r<.9?['Underspending','var(--amber)']:['On pace','var(--green)'];
+  $('#pOut').innerHTML='<b style="color:'+st[1]+'">'+st[0]+'</b><br>Should have spent about $'+Math.round(exp).toLocaleString()+' by day '+d+'. Actual $'+s.toLocaleString()+' ('+Math.round(r*100)+'%). At this rate the month ends at $'+Math.round(s/d*31).toLocaleString()+'.';
+  $('#bars').innerHTML=C.map(([n,bud,sp])=>{const e=bud*d/31,w=Math.min(100,sp/bud*100),m=Math.min(100,e/bud*100),col=sp>e*1.1?'var(--red2)':sp<e*.9?'var(--amber)':'var(--green)';return '<div><span>'+n+'</span><i><b style="width:'+w+'%;background:'+col+'"></b><u style="left:'+m+'%"></u></i><span style="text-align:right;font-family:var(--mono);font-size:12px">$'+sp+'</span></div>'}).join('');}
+['#pB','#pS','#pD'].forEach(s=>$(s).addEventListener('input',pace));pace();
+
+/* LSM form → ticket */
+$('#lsm').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target),g=k=>f.get(k)||'';
+  const us=g('brand').includes('US'),slug=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+  const goal=g('goal'),month=(g('start')?new Date(g('start')+'T12:00').toLocaleString('en',{month:'short'}):'').toLowerCase();
+  const name=[us?'bbb-us':'bb-ca','lsm',slug(g('store')),slug(goal),month].filter(Boolean).join('-');
+  const page={ 'Catering orders':'/catering/','More walk-ins':'/locations/','App sign-ups':us?'/barrio-rewards':'/vip-new/','Grand opening':'/locations/','Local event':'/news/'}[goal];
+  const host=us?'barrioburritobar.com':'barburrito.ca';
+  const days=g('start')&&g('end')?Math.round((new Date(g('end'))-new Date(g('start')))/864e5)+1:0,total=days*(+g('budget')||0);
+  const miss=[];if(!g('store'))miss.push('Store');if(!days)miss.push('Dates');if(!(+g('budget')))miss.push('Budget');
+  miss.push('Franchise partner approval in writing');if(goal==='Grand opening')miss.push('Google profile opening date set');
+  $('#tOut').innerHTML='<span class="mono" style="color:var(--yolk)">New ticket</span><div class="tt" style="margin-top:6px">'+goal+' · '+(g('store')||'Store?')+'</div><dl><dt>Name</dt><dd><code style="background:rgba(255,255,255,.1);padding:2px 5px;border-radius:3px;word-break:break-all">'+name+'</code></dd><dt>Platforms</dt><dd>'+(goal==='Catering orders'?'Google Search + Meta':'Meta + Google')+'</dd><dt>Targeting</dt><dd>5 km around the store, Presence only</dd><dt>Budget</dt><dd>$'+(+g('budget')||0)+'/day × '+days+' days = $'+total.toLocaleString()+'</dd><dt>Link</dt><dd style="word-break:break-all">'+host+page+'?utm_source=meta&amp;utm_medium=paid-social&amp;utm_campaign='+name+'</dd><dt>Notes</dt><dd>'+(g('notes')||'None')+'</dd></dl><div class="warn">Before it starts: '+miss.join(' · ')+'</div>';});
+$('#lsm').requestSubmit();
+</script>
+</body>
+</html>
