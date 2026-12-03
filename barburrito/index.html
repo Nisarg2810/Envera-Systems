@@ -47,8 +47,8 @@ button{cursor:pointer;background:none;border:0}
 
 /* hero */
 .hero{position:relative;overflow:hidden;background:var(--cream);border-bottom:2px solid var(--ink)}
-.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,60px);align-items:center;max-width:var(--max);margin:0 auto;padding:clamp(40px,6vw,80px) var(--pad)}
-.hero h1{font-family:var(--disp);font-weight:400;font-size:clamp(40px,5.6vw,78px);line-height:.95;letter-spacing:-.02em;text-transform:uppercase;margin-top:16px}
+.hero .in{max-width:var(--max);margin:0 auto;padding:clamp(40px,6vw,72px) var(--pad)}
+.hero h1{font-family:var(--sans);font-weight:700;font-size:clamp(28px,3.2vw,40px);line-height:1.15;letter-spacing:-.015em;margin-top:16px;max-width:760px}
 .hero h1 em{font-style:normal;color:var(--red)}
 .hero p{margin-top:20px;font-size:clamp(17px,1.4vw,19px);color:var(--soft);max-width:540px}
 .hero .src{margin-top:18px;font-size:13.5px;color:var(--muted)}
@@ -244,15 +244,9 @@ table.nro td.flag{color:var(--red2);font-size:12.5px}
 <section class="hero">
   <div class="in">
     <div>
-      <span class="chip r">Digital Marketing Coordinator · Marketing &amp; Technology</span>
-      <h1>Seven tickets this job would get. <em>I did them.</em></h1>
-      <p>Each one has the request and the finished work, built from what BarBurrito and Barrio Burrito Bar publish today.</p>
-    </div>
-    <div class="board" id="board" aria-label="Ticket board">
-      <div class="col" data-c="0"><h6>Requested <b id="c0">7</b></h6></div>
-      <div class="col" data-c="1"><h6>Doing <b id="c1">0</b></h6></div>
-      <div class="col" data-c="2"><h6>QA <b id="c2">0</b></h6></div>
-      <div class="col done" data-c="3"><h6>Done <b id="c3">0</b></h6></div>
+      <span class="chip r">Digital Marketing Coordinator</span>
+      <h1>Seven tasks from this job, done.</h1>
+      <p>These are seven things this job would ask me to do. I did each one for BarBurrito. Scroll down to see them.</p>
     </div>
   </div>
 </section>
@@ -574,19 +568,19 @@ table.nro td.flag{color:var(--red2);font-size:12.5px}
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 /* board */
 const T=[['01','Calgary Seton: catering ads','t1'],['02','Gift card offers: CA + US check','t2'],['03','14 US openings tracker','t3'],['04','Delivery app → our app','t4'],['05','Agency notes + audit','t5'],['06','Monday report + pacing','t6'],['07','One form for local requests','t7']];
-const cols=$$('#board .col');
-T.forEach(([n,t,id])=>{const a=document.createElement('a');a.className='tk';a.href='#'+id;a.innerHTML='<small>TICKET '+n+'</small>'+t;a.dataset.id=id;cols[0].appendChild(a);});
-const count=()=>cols.forEach((c,i)=>$('#c'+i).textContent=c.querySelectorAll('.tk').length);
+const cols=$$('#board .col');const hasBoard=cols.length>0;
+if(hasBoard)T.forEach(([n,t,id])=>{const a=document.createElement('a');a.className='tk';a.href='#'+id;a.innerHTML='<small>TICKET '+n+'</small>'+t;a.dataset.id=id;cols[0].appendChild(a);});
+const count=()=>{if(hasBoard)cols.forEach((c,i)=>$('#c'+i).textContent=c.querySelectorAll('.tk').length);};
 const done=new Set();
-function moveTo(id,ci){const tk=$('.tk[data-id="'+id+'"]');if(tk&&tk.parentElement!==cols[ci]){cols[ci].appendChild(tk);count();}}
+function moveTo(id,ci){if(!hasBoard)return;const tk=$('.tk[data-id="'+id+'"]');if(tk&&tk.parentElement!==cols[ci]){cols[ci].appendChild(tk);count();}}
 function markDone(id){if(done.has(id))return;done.add(id);moveTo(id,3);$('#doneTxt').textContent=done.size+' / 7 tickets';$('#doneBar').style.width=(done.size/7*100)+'%';}
 const intro=matchMedia('(prefers-reduced-motion: reduce)').matches;
 // little intro: tickets walk across once
-if(!intro){T.forEach(([,,id],i)=>{setTimeout(()=>moveTo(id,1),500+i*220);setTimeout(()=>moveTo(id,2),1700+i*220);setTimeout(()=>moveTo(id,0),3200+i*120);});}
+if(!intro&&hasBoard){T.forEach(([,,id],i)=>{setTimeout(()=>moveTo(id,1),500+i*220);setTimeout(()=>moveTo(id,2),1700+i*220);setTimeout(()=>moveTo(id,0),3200+i*120);});}
 count();
 // as you read a ticket, it lands in Done
 const tio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&e.intersectionRatio>.25){markDone(e.target.id);}}),{threshold:[.25]});
-setTimeout(()=>$$('section.ticket').forEach(s=>tio.observe(s)),3600);
+setTimeout(()=>$$('section.ticket').forEach(s=>tio.observe(s)),hasBoard?3600:300);
 
 /* reveal */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.06});
