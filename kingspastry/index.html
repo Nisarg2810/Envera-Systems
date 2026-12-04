@@ -292,34 +292,15 @@ body{background:#fefbf8}
 .sp-flat summary{cursor:pointer;font-family:Jost,sans-serif;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--pu);text-align:center}
 .sp-flat p{margin-top:10px;font-style:italic;color:var(--mut)}
 
-/* 07 plan */
-.pl3{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;max-width:1000px;margin:0 auto}
-.pl3 b{display:block;font-family:Jost,sans-serif;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--or);font-weight:500;padding-bottom:10px;border-bottom:2px solid var(--pu);margin-bottom:14px}
-.pl3 p{font-size:15.5px;line-height:1.75}
-@media (max-width:900px){.pl3{grid-template-columns:1fr;max-width:620px}}
-.pl{display:grid;grid-template-columns:1.2fr 1fr;gap:0;background:var(--pu);color:#fef8f1;border-radius:10px;overflow:hidden;text-decoration:none;box-shadow:0 30px 60px -36px rgba(86,26,79,.8);transition:transform .2s}
-.pl:hover{transform:translateY(-3px)}
-.pl-l{padding:36px 34px}
-.pl-l small{font-family:var(--pixel);font-size:9px;color:var(--pink)}
-.k .pl-l h3{font-family:"Libre Baskerville",Georgia,serif;text-transform:none;letter-spacing:-.01em;font-weight:700;font-size:clamp(24px,3vw,32px);line-height:1.15;margin:12px 0 10px}
-.pl-l p{color:#f0dde8;font-size:15px}
-.pl-go{display:inline-block;margin-top:20px;font-family:Jost,sans-serif;font-size:12px;letter-spacing:.08em;text-transform:uppercase;background:var(--pink);color:var(--pu);padding:12px 18px;border-radius:6px}
-.pl-r{background:#561a4f;padding:30px 28px;display:grid;gap:10px;align-content:center}
-.pl-r div{display:grid;grid-template-columns:110px 1fr;gap:10px;align-items:center;background:rgba(255,255,255,.08);border-radius:8px;padding:12px 14px;font-size:14px}
-.pl-r b{font-family:var(--pixel);font-size:8px;line-height:1.6;color:var(--pink);font-weight:400}
-
 @media (max-width:900px){
   .au-stats{grid-template-columns:repeat(3,1fr)}
   .au-list{grid-template-columns:1fr}
-  .pl{grid-template-columns:1fr}
 }
 @media (max-width:560px){
   .au-stats{grid-template-columns:1fr 1fr}
   .au dl{grid-template-columns:1fr}
   .sp{aspect-ratio:auto;padding:20px 16px 16px}
   .sp-foot{flex-direction:column}
-  .pl-l{padding:28px 22px}.pl-r{padding:22px 18px}
-  .pl-r div{grid-template-columns:1fr}
 }
 
 /* play fab: hidden while the intro is open */
@@ -742,8 +723,8 @@ body.lock .play-fab{display:none}
   <section class="k-hero">
     <p class="k-eye">For Marichou · Marketing &amp; Category Specialist</p>
     <h1>A few things,<br>fresh from the oven.</h1>
-    <p class="k-it">Website fixes, two sales sheets, promo, a label and a 90-day plan. All made for King's Pastry.</p>
-    <nav class="k-nav"><a href="#web">01 Website</a><a href="#audit">02 Under the hood</a><a href="#sheet">03 Sales sheet</a><a href="#spiral">04 Take two</a><a href="#promo">05 Promo</a><a href="#label">06 Label</a><a href="#plan">07 The plan</a></nav>
+    <p class="k-it">Website fixes, two sales sheets, promo and a label. All made for King's Pastry.</p>
+    <nav class="k-nav"><a href="#web">01 Website</a><a href="#audit">02 Under the hood</a><a href="#sheet">03 Sales sheet</a><a href="#spiral">04 Take two</a><a href="#promo">05 Promo</a><a href="#label">06 Label</a></nav>
   </section>
 
   <!-- 01 WEBSITE -->
@@ -1002,16 +983,6 @@ body.lock .play-fab{display:none}
         <li>Storage line in both languages</li>
         <li>Company name and address</li>
       </ol>
-    </div>
-  </section>
-
-  <!-- 07 PLAN -->
-  <section class="k-sec" id="plan">
-    <div class="k-head"><span class="k-num">07</span><h2>The plan</h2><p class="k-it">How I'd spend my first 90 days.</p></div>
-    <div class="pl3">
-      <div><b>Days 1 to 30</b><p>I'd spend the first month learning before I change anything. I want to know the range well enough to talk about any item without looking it up, so I'd spend time on the bakery floor, with R&amp;D and with QA, and sit in on as many sales calls as you'll let me. I'd go through every sales sheet, brochure and label we have and keep a simple list of what's current and what isn't. And I'd visit stores. A few afternoons in grocery bakeries around the GTA will tell me more about where we sit next to the competition than any report. At the end of the month I'd bring you what I found, and we'd agree on what matters most.</p></div>
-      <div><b>Days 31 to 60</b><p>In the second month I'd start building things that last. The sales materials would move onto one set of templates, so a new sheet takes an afternoon and every rep is sending the same version. Labels would get a written checklist and a clear sign-off with QA before anything goes to print. I'd also put together a first pricing comparison from the store visits, and work with sales and production on a forecast for one product, so we have something real to check against later.</p></div>
-      <div><b>Days 61 to 90</b><p>By the third month I'd want to take one launch from start to finish: the sales sheet, the label, the promo pieces, the web page and the note that tells our own team what's coming. I'd work through the website fixes above, starting with the ones buyers would notice. Then I'd sit down with you, look at how the forecast held up against what actually sold, and talk honestly about what worked and what I'd do differently next quarter.</p></div>
     </div>
   </section>
 
