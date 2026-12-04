@@ -840,7 +840,7 @@ body.lock .play-fab{display:none}
         <span class="au-p lo">Low</span>
         <h3>No structured data, no canonical tags</h3>
         <p class="au-f">No <code>ld+json</code> on any page and no <code>rel="canonical"</code>.</p>
-        <dl><dt>Fix</dt><dd>Organization markup on the homepage (below) and Product markup on the product template, filled from CMS fields. Turn on the global canonical URL setting.</dd>
+        <dl><dt>Fix</dt><dd>Organization markup on the homepage and Product markup on the product template, filled from CMS fields. Turn on the global canonical URL setting.</dd>
         <dt>Why it matters</dt><dd>Search engines and AI answers read structured data first. It's how they know the name, address and phone are the real ones.</dd></dl>
       </article>
       <article class="au">
@@ -852,32 +852,6 @@ body.lock .play-fab{display:none}
       </article>
     </div>
 
-    <div class="au-code">
-      <p class="au-cap">Ready to paste into the homepage head. Facts from your own Contact page.</p>
-<pre><code>&lt;script type="application/ld+json"&gt;
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "King's Pastry",
-  "url": "https://www.kingspastry.com",
-  "foundingDate": "1996",
-  "email": "info@kingspastry.com",
-  "telephone": "+1-905-238-8328",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "5880 Falbourne St.",
-    "addressLocality": "Mississauga",
-    "addressRegion": "ON",
-    "postalCode": "L5R 3L8",
-    "addressCountry": "CA"
-  }
-}
-&lt;/script&gt;
-
-&lt;meta property="og:title" content="King's Pastry | Cakes and Pastries Since 1996"&gt;
-&lt;meta property="og:description" content="Frozen cakes, pastries and desserts for retail and food service."&gt;
-&lt;meta property="og:image" content="https://www.kingspastry.com/og/home.jpg"&gt;</code></pre>
-    </div>
   </section>
 
   <!-- 03 SALES SHEET -->
