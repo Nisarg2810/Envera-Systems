@@ -293,6 +293,10 @@ body{background:#fefbf8}
 .sp-flat p{margin-top:10px;font-style:italic;color:var(--mut)}
 
 /* 07 plan */
+.pl3{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;max-width:1000px;margin:0 auto}
+.pl3 b{display:block;font-family:Jost,sans-serif;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--or);font-weight:500;padding-bottom:10px;border-bottom:2px solid var(--pu);margin-bottom:14px}
+.pl3 p{font-size:15.5px;line-height:1.75}
+@media (max-width:900px){.pl3{grid-template-columns:1fr;max-width:620px}}
 .pl{display:grid;grid-template-columns:1.2fr 1fr;gap:0;background:var(--pu);color:#fef8f1;border-radius:10px;overflow:hidden;text-decoration:none;box-shadow:0 30px 60px -36px rgba(86,26,79,.8);transition:transform .2s}
 .pl:hover{transform:translateY(-3px)}
 .pl-l{padding:36px 34px}
@@ -1003,22 +1007,18 @@ body.lock .play-fab{display:none}
 
   <!-- 07 PLAN -->
   <section class="k-sec" id="plan">
-    <div class="k-head"><span class="k-num">07</span><h2>The plan</h2><p class="k-it">How I'd spend my first 90 days, week by week.</p></div>
-    <a class="pl" href="plan/">
-      <div class="pl-l"><small>WORLD 1-1 TO 3-4</small><h3>The plan for my first 90 days at King's Pastry.</h3><p>Every duty in the role, week by week: what I'd learn, build and ship, how we'd measure it, and what I'd need from you.</p><span class="pl-go">Open the 30-60-90 →</span></div>
-      <div class="pl-r">
-        <div><b>DAYS 1–30</b><span>Listen &amp; learn: products, shelf, audits</span></div>
-        <div><b>DAYS 31–60</b><span>Build the engine: templates, labels, pricing</span></div>
-        <div><b>DAYS 61–90</b><span>Ship &amp; scale: a launch, the website, a scorecard</span></div>
-      </div>
-    </a>
+    <div class="k-head"><span class="k-num">07</span><h2>The plan</h2><p class="k-it">How I'd spend my first 90 days.</p></div>
+    <div class="pl3">
+      <div><b>Days 1 to 30</b><p>I'd spend the first month learning before I change anything. I want to know the range well enough to talk about any item without looking it up, so I'd spend time on the bakery floor, with R&amp;D and with QA, and sit in on as many sales calls as you'll let me. I'd go through every sales sheet, brochure and label we have and keep a simple list of what's current and what isn't. And I'd visit stores. A few afternoons in grocery bakeries around the GTA will tell me more about where we sit next to the competition than any report. At the end of the month I'd bring you what I found, and we'd agree on what matters most.</p></div>
+      <div><b>Days 31 to 60</b><p>In the second month I'd start building things that last. The sales materials would move onto one set of templates, so a new sheet takes an afternoon and every rep is sending the same version. Labels would get a written checklist and a clear sign-off with QA before anything goes to print. I'd also put together a first pricing comparison from the store visits, and work with sales and production on a forecast for one product, so we have something real to check against later.</p></div>
+      <div><b>Days 61 to 90</b><p>By the third month I'd want to take one launch from start to finish: the sales sheet, the label, the promo pieces, the web page and the note that tells our own team what's coming. I'd work through the website fixes above, starting with the ones buyers would notice. Then I'd sit down with you, look at how the forecast held up against what actually sold, and talk honestly about what worked and what I'd do differently next quarter.</p></div>
+    </div>
   </section>
 
   <section class="k-end">
     <h2>That's a taste.</h2>
     <p class="k-it">Happy to talk about the rest.</p>
     <div class="k-btns">
-      <a class="k-btn" href="plan/">See the 30-60-90</a>
       <a class="k-btn" href="mailto:durvathakker7@gmail.com?subject=Hi%20Durva">Email Durva</a>
       <a class="k-btn ghost" href="https://www.linkedin.com/in/durvathakkar" target="_blank" rel="noopener">LinkedIn</a>
     </div>
